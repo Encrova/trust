@@ -42,7 +42,7 @@ The app shows no third-party ads, and we use no advertising trackers or third-pa
 
 ## Where data is stored
 
-**Hidenc Vault.** Encrypted files are stored on Cloudflare R2 under its European Union jurisdiction. Vault data and server functions run on Google Firebase and Google Cloud in the European Union.
+**Hidenc Vault.** Encrypted files are stored on Cloudflare R2 under its European Union jurisdiction. Vault data and server functions run on Google Firebase and Google Cloud in the European Union. The sign-in service, Firebase Authentication, runs in the United States.
 
 **Hidenc.** Encrypted messages and files are stored on Google Firebase.
 
