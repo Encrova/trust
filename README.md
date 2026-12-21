@@ -57,8 +57,3 @@ The full policy is in our [security policy](https://github.com/Encrova/.github/b
 | **Company** | [Encrova](https://encrova.com) · [Hidenc](https://hidenc.com) |
 
 Encrova Holding Limited, Hong Kong.
-
-<!--
-BORRADOR (quitar antes de publicar):
-© Encrova Holding Limited. All rights reserved.
--->
