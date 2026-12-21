@@ -1,0 +1,8 @@
+# Quién revisa qué en este repositorio.
+# Las partes sensibles las revisa el fundador; el resto, el equipo de desarrollo.
+# Decisión del fundador del 21-dic-2026 (paso 4 de Ingeniería). Si cambias este archivo, actualiza la copia en encrova-infra.
+
+* @encrova-founder
+
+/.github/ @encrova-founder
+/CODEOWNERS @encrova-founder
