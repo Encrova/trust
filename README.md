@@ -14,7 +14,7 @@ How we protect the people who use our products, and how to tell us about a secur
 
 **No phone number or email to sign up.** We do not ask for your phone number, your email, your address book or your location.
 
-**No third-party ads, no data sales.** Neither app shows third-party ads or sells data.
+**No third-party ads, no data sales.** None of our products shows third-party ads or sells data.
 
 ## What we cannot see, and what we don't do
 
@@ -22,7 +22,7 @@ To run a service, we need some information. Because we never hold your keys, we 
 
 ### Hidenc
 
-We cannot read the messages, photos, documents or voice notes you send in chats, or listen to your calls. We don't sell your data, show third-party ads or build profiles.
+We cannot read the messages, photos, documents or voice notes you send in chats, or listen to your calls. We don't sell your data, show third-party ads or build advertising profiles.
 
 To run the service we need some data, such as your alias and your contacts in Hidenc. The Hidenc privacy policy explains which and why.
 
@@ -36,6 +36,8 @@ To run the service we need some technical data, such as the storage you use and 
 
 To report a security issue, write to support@encrova.com. Tell us what you found and how to reproduce it, and please give us time to fix it before making it public. Please test only with your own accounts and data. We will reply and keep you updated while we work on it.
 
+The full policy is in our [security policy](https://github.com/Encrova/.github/blob/main/SECURITY.md). Our websites also publish it at `/.well-known/security.txt`.
+
 ## Product security and privacy
 
 - [Hidenc security](https://hidenc.com/messenger/security)
@@ -44,4 +46,19 @@ To report a security issue, write to support@encrova.com. Tell us what you found
 - [Hidenc Vault privacy policy](https://hidenc.com/vault/privacy)
 - [encrova.com privacy policy](https://encrova.com/privacy)
 
+## About this repository
+
+| | |
+|---|---|
+| **What it is** | The public copy of [encrova.com/trust](https://encrova.com/trust) |
+| **Reference** | The website. Changes are made there first, then copied here |
+| **Language** | English |
+| **Changes** | By pull request, with signed commits and review ([`.github/CODEOWNERS`](.github/CODEOWNERS)) |
+| **Company** | [Encrova](https://encrova.com) · [Hidenc](https://hidenc.com) |
+
 Encrova Holding Limited, Hong Kong.
+
+<!--
+BORRADOR (quitar antes de publicar):
+© Encrova Holding Limited. All rights reserved.
+-->
